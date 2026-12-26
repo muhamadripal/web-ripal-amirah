@@ -1,0 +1,370 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff0f5;
+    color: #4a2434;
+}
+
+/* NAVBAR */
+
+header {
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.navbar h2 {
+    color: #e84373;
+}
+
+.navbar h2 span {
+    color: #ff6b81;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #4a2434;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #e84373;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    background: linear-gradient(
+        135deg,
+        #ffe0eb,
+        #fff5f8,
+        #ffc6d9
+    );
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: #e84373;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #e84373;
+}
+
+.hero h2 {
+    color: #e84373;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    background: #e84373;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #c72c5d;
+    transform: translateY(-3px);
+}
+
+/* ANIMASI HATI */
+
+.heart {
+    font-size: 150px;
+    color: #e84373;
+    animation: detak 1.5s infinite;
+    text-shadow: 0 10px 30px #ffb6c1;
+}
+
+@keyframes detak {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* KISAH */
+
+.kisah {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.kisah h2,
+.foto h2,
+.pesan h2,
+.video-motor h2 {
+    font-size: 35px;
+    color: #e84373;
+    margin-bottom: 20px;
+}
+
+.deskripsi {
+    margin-bottom: 45px;
+    line-height: 1.8;
+}
+
+.card-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    flex: 1;
+    box-shadow: 0 5px 20px rgba(232,67,115,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 50px;
+    color: #e84373;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #e84373;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+/* FOTO KITA */
+
+.foto {
+    padding: 80px 10%;
+    text-align: center;
+    background: #fff5f8;
+}
+
+.foto-box {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 15px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(232,67,115,0.15);
+    transition: 0.3s;
+}
+
+.foto-box:hover {
+    transform: translateY(-5px);
+}
+
+.foto-box img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+.foto-caption {
+    padding: 25px;
+}
+
+.foto-caption h3 {
+    color: #e84373;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.foto-caption p {
+    color: #777;
+}
+
+/* VIDEO MOTOR */
+
+.video-motor {
+    padding: 80px 10%;
+    text-align: center;
+    background: #ffe0eb;
+}
+
+.video-box {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 15px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(232,67,115,0.15);
+    transition: 0.3s;
+}
+
+.video-box:hover {
+    transform: translateY(-5px);
+}
+
+.video-box video {
+    width: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+.video-box h3 {
+    color: #e84373;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.video-box p {
+    margin: 15px 0;
+    color: #777;
+    line-height: 1.8;
+}
+
+/* PESAN CINTA */
+
+.pesan {
+    padding: 80px 10%;
+    text-align: center;
+    background: #fff5f8;
+}
+
+.quote {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.quote p {
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.quote span {
+    display: block;
+    margin-top: 25px;
+    color: #e84373;
+}
+
+/* FOOTER */
+
+footer {
+    background: #e84373;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .heart {
+        font-size: 100px;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .foto-box img {
+        height: 300px;
+    }
+
+    .kisah h2,
+    .foto h2,
+    .pesan h2,
+    .video-motor h2 {
+        font-size: 28px;
+    }
+
+    .quote {
+        padding: 25px;
+    }
+
+    .video-box {
+        padding: 10px;
+    }
+}
